@@ -1,0 +1,7 @@
+{
+  "name": "Dong Yen English Assessment Suite",
+  "description": "Comprehensive tool for English teachers at THCS Dong Yen: AI Generation, Shuffling with Listening Lock, and TTS Audio Creation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
